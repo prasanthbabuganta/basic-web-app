@@ -15,6 +15,12 @@ import tutorial.entities.BlogEntry;
  */
 @Controller
 public class BlogEntryController {
+
+    @RequestMapping(value = "/", method = RequestMethod.GET)
+    public String home() {
+        return "view";
+    }
+
     @RequestMapping(value = "/test", method = RequestMethod.POST)
     public @ResponseBody BlogEntry test(@RequestBody BlogEntry entry){
         /*
